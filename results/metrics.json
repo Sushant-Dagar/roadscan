@@ -1,0 +1,36 @@
+{
+ "single_plane": {
+  "ground_precision": 0.9884395814976185,
+  "ground_recall": 0.9400754678795497,
+  "ground_iou": 0.9298519594745515,
+  "pole": {
+   "recall": "212/313",
+   "precision": "218/226"
+  },
+  "vehicle": {
+   "recall": "106/198",
+   "precision": "106/129"
+  },
+  "wall_or_vegetation": {
+   "recall": "91/100",
+   "precision": "91/209"
+  }
+ },
+ "zoned": {
+  "ground_precision": 0.9750209991029132,
+  "ground_recall": 0.9999765660783332,
+  "ground_iou": 0.9749987212584997,
+  "pole": {
+   "recall": "254/313",
+   "precision": "260/274"
+  },
+  "vehicle": {
+   "recall": "150/198",
+   "precision": "150/171"
+  },
+  "wall_or_vegetation": {
+   "recall": "95/100",
+   "precision": "95/118"
+  }
+ }
+}
